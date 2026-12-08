@@ -1,0 +1,14 @@
+name: build
+on:
+  push:
+    branches:
+      - 'secc-*'
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: build
+        run: |
+          echo "build ok"
+          python3 -V
